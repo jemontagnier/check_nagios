@@ -1,0 +1,4 @@
+auto_submit_ok_on_ack.sh --> Remet en status OK une sonde passive apres un Acknowledge
+check_faxstat.sh         --> Check un Fax Hylafax 
+check_udp.sh             --> Check de port UDP avec nmap
+check_dns-cluster.pl	 --> Check des IP d'un cluster DNS
